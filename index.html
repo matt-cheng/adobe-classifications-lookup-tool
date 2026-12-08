@@ -198,7 +198,8 @@
   <div class="status" id="status"></div>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<!-- SheetJS 0.20.3 from the official CDN (cdnjs/npm stopped at 0.18.5, which has CVE-2023-30533 and CVE-2024-22363) -->
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 <script>
 let srcData = null, tgtData = null, tgtFileType = null, tgtFileName = null;
 
